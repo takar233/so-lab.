@@ -1,0 +1,20 @@
+{
+  "project_name": "Розробка вебзастосунку для планування консультацій",
+  "hourly_rate": 400,
+  "contingency_percent": 15,
+  "tasks": [
+    {"id":"A","name":"Збір і уточнення вимог","depends_on":[],"optimistic":2,"most_likely":3,"pessimistic":5,"team_size":1},
+    {"id":"B","name":"Проєктування архітектури та моделі даних","depends_on":["A"],"optimistic":3,"most_likely":4,"pessimistic":7,"team_size":1},
+    {"id":"C","name":"Розробка інтерфейсу","depends_on":["A"],"optimistic":4,"most_likely":6,"pessimistic":9,"team_size":1},
+    {"id":"D","name":"Розробка серверної частини","depends_on":["B"],"optimistic":5,"most_likely":7,"pessimistic":11,"team_size":1},
+    {"id":"E","name":"Інтеграція інтерфейсу із сервером","depends_on":["C","D"],"optimistic":2,"most_likely":3,"pessimistic":5,"team_size":2},
+    {"id":"F","name":"Тестування та виправлення помилок","depends_on":["E"],"optimistic":3,"most_likely":5,"pessimistic":8,"team_size":1},
+    {"id":"G","name":"Підготовка документації та реліз","depends_on":["F"],"optimistic":1,"most_likely":2,"pessimistic":3,"team_size":1}
+  ],
+  "risks": [
+    {"id":"R1","description":"Зміна вимог під час розробки","probability":4,"impact":4,"response":"Погоджувати зміни та вести журнал вимог"},
+    {"id":"R2","description":"Затримка інтеграції компонентів","probability":3,"impact":4,"response":"Рано визначити API та виконувати інтеграційні перевірки"},
+    {"id":"R3","description":"Недостатній час на тестування","probability":3,"impact":5,"response":"Зарезервувати час і починати тестування поступово"},
+    {"id":"R4","description":"Відсутність ключового учасника команди","probability":2,"impact":4,"response":"Документувати рішення та розподілити знання"}
+  ]
+}
