@@ -1,0 +1,6 @@
+case_id,existing_start,existing_end,new_start,new_end,buffer,expected
+D01,120,180,180,220,5,conflict
+D02,120,180,185,220,5,accepted
+D03,120,180,184,220,5,conflict
+D04,100,160,150,200,5,conflict
+D05,100,160,165,200,5,accepted

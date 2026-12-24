@@ -1,0 +1,10 @@
+requirement_id,requirement_summary,test_ids,evidence
+R1,Ролі та потреби,Inspection,scope.md містить три ролі та потреби
+R2,Валідне бронювання,T01,accepted для вільного інтервалу
+R3,Межі часу,T05;T06,accepted на верхній межі та rejected для некоректного інтервалу
+R4,Мінімальний буфер,T02;T03,conflict при 0 хв і accepted при 5 хв
+R5,Перетин,T04,conflict для інтервалів що перетинаються
+R6,Ідемпотентність,T08,duplicate-retry
+R7,Конфлікт ID,T09,id-conflict
+R8,Журнал,T10,ID та статус збережені
+R9,Експеримент,EXP01-EXP06,2 буфери x 3 обсяги; фактичні вимірювання у experiment_results.csv

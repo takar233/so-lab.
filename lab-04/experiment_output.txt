@@ -1,0 +1,8 @@
+Експеримент завершено. Фактичні результати:
+{'buffer_minutes': 5, 'requests': 10, 'conflicts_detected': 10, 'elapsed_ms': '0.042', 'expected_conflicts': 10, 'result': 'PASS'}
+{'buffer_minutes': 5, 'requests': 50, 'conflicts_detected': 50, 'elapsed_ms': '0.092', 'expected_conflicts': 50, 'result': 'PASS'}
+{'buffer_minutes': 5, 'requests': 100, 'conflicts_detected': 100, 'elapsed_ms': '0.172', 'expected_conflicts': 100, 'result': 'PASS'}
+{'buffer_minutes': 10, 'requests': 10, 'conflicts_detected': 10, 'elapsed_ms': '0.018', 'expected_conflicts': 10, 'result': 'PASS'}
+{'buffer_minutes': 10, 'requests': 50, 'conflicts_detected': 50, 'elapsed_ms': '0.085', 'expected_conflicts': 50, 'result': 'PASS'}
+{'buffer_minutes': 10, 'requests': 100, 'conflicts_detected': 100, 'elapsed_ms': '0.200', 'expected_conflicts': 100, 'result': 'PASS'}
+Результати записано у experiment_results.csv

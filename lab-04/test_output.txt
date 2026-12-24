@@ -1,0 +1,11 @@
+PASS: T01 free booking | actual=accepted | expected=accepted
+PASS: T02 no buffer gap | actual=conflict | expected=conflict
+PASS: T03 exact five-minute gap | actual=accepted | expected=accepted
+PASS: T04 overlap | actual=conflict | expected=conflict
+PASS: T05 upper day boundary | actual=accepted | expected=accepted
+PASS: T06 invalid interval | actual=rejected | expected=rejected
+PASS: T07 buffer below minimum | actual=rejected | expected=rejected
+PASS: T08 identical retry | actual=duplicate-retry | expected=duplicate-retry
+PASS: T09 ID conflict | actual=id-conflict | expected=id-conflict
+PASS: T10 journal | actual={'id': 'E', 'status': 'id-conflict'} | expected={'id': 'E', 'status': 'id-conflict'}
+Результат: 10/10 тестів пройдено
